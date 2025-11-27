@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+
+  <style>
+    .data {
+      border-collapse: collapse;
+    }
+
+    .data tr,
+    .data td {
+      border: 1px solid #000;
+    }
+
+    /* 第一个为aque */
+    .data tr:first-child {
+      background-color: aqua;
+    }
+
+    /* 最后一个为blueviolet */
+    .data tr:last-child {
+      background-color: blueviolet;
+    }
+
+    /* 偶数为蓝色 */
+    .data tr:nth-child(even) {
+      background-color: blue;
+    }
+  </style>
+</head>
+
+<body>
+  <table class="data">
+    <tr>
+      <td>姓名</td>
+      <td>年龄</td>
+      <td>性别</td>
+    </tr>
+
+    <tr>
+      <td>张三</td>
+      <td>18</td>
+      <td>男</td>
+    </tr>
+    <tr>
+      <td>李四</td>
+      <td>20</td>
+      <td>女</td>
+    </tr>
+    <tr>
+      <td>王五</td>
+      <td>22</td>
+      <td>男</td>
+    </tr>
+    <tr>
+      <td>赵六</td>
+      <td>24</td>
+      <td>女</td>
+    </tr>
+  </table>
+</body>
+
+</html>
